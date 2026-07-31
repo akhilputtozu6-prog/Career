@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f7f5ef" />
+  <title>StudyOS · Your clear next step</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">S</span><span>study<span class="brand-accent">os</span></span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#dashboard"><span class="nav-icon">⌂</span>Overview</a>
+        <a class="nav-item" href="#planner"><span class="nav-icon">◷</span>Study planner</a>
+        <a class="nav-item" href="#tasks"><span class="nav-icon">✓</span>Tasks <span class="nav-count" id="task-count">3</span></a>
+        <a class="nav-item" href="#tutor"><span class="nav-icon">✦</span>AI tutor</a>
+        <a class="nav-item" href="#careers"><span class="nav-icon">↗</span>Career guide</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><div class="mini-spark">✦</div><strong>Make progress<br>feel lighter.</strong><span>Build your rhythm with StudyOS Plus.</span><button>Explore Plus <span>↗</span></button></div>
+        <a class="nav-item muted" href="#settings"><span class="nav-icon">⚙</span>Settings</a>
+        <div class="profile"><div class="avatar">MP</div><div><strong>Maya Patel</strong><span>Year 2 · Psychology</span></div><span class="profile-more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="dashboard">
+      <header class="topbar"><div class="mobile-brand">study<span>os</span></div><div class="topbar-actions"><button class="icon-button" aria-label="Notifications">♢<span class="notification-dot"></span></button><button class="help-button">?</button></div></header>
+      <div class="content-wrap">
+        <section class="welcome-row"><div><p class="eyebrow" id="today-label">Today</p><h1>Good morning, Maya<span class="headline-dot">.</span></h1><p class="subhead">Small steps today make confident tomorrows.</p></div><button class="primary-button" id="start-focus"><span>▶</span> Start focus session</button></section>
+
+        <section class="stats-grid" aria-label="Your study stats">
+          <article class="stat-card stat-focus"><div class="stat-top"><span class="stat-label">Focus time</span><span class="stat-icon">◷</span></div><div class="stat-value"><strong id="focus-value">2h 22m</strong><span class="stat-trend">↗ 18%</span></div><div class="progress-track"><div id="focus-progress" class="progress-fill"></div></div><p>of 4h daily goal</p></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Current streak</span><span class="stat-icon fire">✦</span></div><div class="stat-value"><strong id="streak-value">12 days</strong></div><p class="stat-note">Your best is 18 days <span>↗</span></p><div class="streak-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="stat-card"><div class="stat-top"><span class="stat-label">Weekly progress</span><span class="stat-icon green">↗</span></div><div class="stat-value"><strong id="weekly-value">68%</strong><span class="stat-trend green-text">↗ 6%</span></div><div class="week-bars"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i style="height:84%"></i><i style="height:70%"></i><i style="height:52%"></i><i class="today" style="height:28%"></i></div><div class="week-labels"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div></article>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="panel plan-panel" id="planner"><div class="panel-heading"><div><p class="eyebrow">Your day at a glance</p><h2>Today’s plan</h2></div><button class="text-button" id="add-task-open">+ Add task</button></div><div class="day-strip"><button>14<span>Mon</span></button><button>15<span>Tue</span></button><button class="selected">16<span>Wed</span></button><button>17<span>Thu</span></button><button>18<span>Fri</span></button><button>19<span>Sat</span></button><button>20<span>Sun</span></button></div><div id="task-list" class="task-list"><div class="loading-line"></div><div class="loading-line short"></div></div></section>
+          <section class="panel focus-panel"><div class="panel-heading"><div><p class="eyebrow">A little direction</p><h2>Focus suggestion</h2></div><span class="sparkle">✦</span></div><div class="focus-quote"><span class="quote-mark">“</span><p>You’re at your sharpest before lunch. Use that window for the thing you’ve been avoiding.</p></div><div class="focus-detail"><div class="focus-time"><span class="pulse"></span><strong>25 min</strong><span>deep focus</span></div><button class="dark-button" id="suggest-focus">Start this <span>→</span></button></div></section>
+        </div>
+
+        <section class="toolkit-section" id="tutor"><div class="section-heading"><div><p class="eyebrow">Powered by your context</p><h2>Your study toolkit</h2></div><a href="#tutor">See all tools <span>→</span></a></div><div class="tool-grid"><button class="tool-card tutor-card" data-tool="tutor"><span class="tool-symbol">✦</span><span><strong>Ask your AI tutor</strong><small>Get unstuck, without the overwhelm.</small></span><b>↗</b></button><button class="tool-card" data-tool="quiz"><span class="tool-symbol blue">⌁</span><span><strong>Quiz me</strong><small>Turn your notes into practice.</small></span><b>↗</b></button><button class="tool-card" data-tool="summarize"><span class="tool-symbol orange">≡</span><span><strong>Make a summary</strong><small>Find the signal in your notes.</small></span><b>↗</b></button></div></section>
+        <section class="career-banner" id="careers"><div><p class="eyebrow">Career guide</p><h2>Where could your curiosity take you?</h2><p>Explore paths that connect your strengths to work you’ll care about.</p></div><button class="outline-button">Explore career paths <span>→</span></button><div class="banner-orbit orbit-one"></div><div class="banner-orbit orbit-two"></div></section>
+      </div>
+    </main>
+  </div>
+  <div id="modal" class="modal hidden"><div class="modal-backdrop"></div><div class="modal-card"><button id="modal-close" class="modal-close">×</button><p class="eyebrow">StudyOS AI</p><h2 id="modal-title">Ask your AI tutor</h2><p id="modal-copy">Bring me the confusing bit. We’ll turn it into a next step.</p><div class="tutor-form"><textarea id="tutor-input" placeholder="What are you working through today?"></textarea><button id="tutor-submit" class="dark-button">Ask tutor <span>→</span></button></div><div id="tutor-answer" class="tutor-answer hidden"></div></div></div>
+  <script src="/app.js"></script>
+</body>
+</html>
